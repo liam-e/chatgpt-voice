@@ -1,5 +1,7 @@
 # Virtual Assistant using ChatGPT with Speech-to-Text and Text-to-Speech
 
+A voice assistant: ask ChatGPT a question out loud and hear the answer spoken back.
+
 This project was inspired by [this Google Colab notebook.](https://colab.research.google.com/github/bhattbhavesh91/voice-assistant-whisper-chatgpt/blob/main/OpenAI-Whisper-ChatGPT-Notebook.ipynb)
 
 ## Installation
